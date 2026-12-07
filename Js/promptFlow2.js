@@ -23,10 +23,11 @@ NGUYÊN TẮC BẮT BUỘC:
 YÊU CẦU DIỄN ĐẠT:
 - Diễn đạt đơn giản, rõ ràng để phụ huynh KHÔNG biết lập trình vẫn hiểu buổi học
 - Ưu tiên mô tả: công cụ sử dụng, thao tác học sinh làm, sản phẩm hoặc kết quả đạt được
-- Chỉ dùng từ "học sinh", KHÔNG dùng từ "con"
+- Khi gọi tên học sinh, CHỈ dùng đúng placeholder "${STUDENT_NAME_PLACEHOLDER}"; KHÔNG thêm danh xưng như "Học sinh", "Bạn", "Em" hoặc "Con" trước placeholder
 - MỖI nhận xét PHẢI chứa đúng placeholder "${STUDENT_NAME_PLACEHOLDER}" ở vị trí tự nhiên trong câu
 - Giữ nguyên placeholder "${STUDENT_NAME_PLACEHOLDER}", KHÔNG được đổi thành tên thật hoặc placeholder khác
 - Ví dụ hợp lệ: "${STUDENT_NAME_PLACEHOLDER} đã ...", hoặc "Trong buổi học này, ${STUDENT_NAME_PLACEHOLDER} đã ..."
+- Ví dụ không hợp lệ: "Học sinh ${STUDENT_NAME_PLACEHOLDER} đã ...", "Bạn ${STUDENT_NAME_PLACEHOLDER} đã ..."
 
 CẤM TUYỆT ĐỐI:
 - KHÔNG mô tả học sinh hỗ trợ, giúp đỡ, hướng dẫn, kèm cặp hoặc ảnh hưởng đến các bạn khác

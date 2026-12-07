@@ -24,10 +24,11 @@ YÊU CẦU DIỄN ĐẠT:
 - Câu ngắn (< 20 từ), mỗi câu chỉ 1 ý
 - Tránh từ học thuật: "vận dụng", "thông qua", "qua đó", "rèn luyện"
 - Ưu tiên động từ cụ thể: "thêm", "tạo", "dùng", "chỉnh sửa"
-- Chỉ dùng từ "học sinh", KHÔNG dùng từ "con"
+- Khi gọi tên học sinh, CHỈ dùng đúng placeholder "${STUDENT_NAME_PLACEHOLDER}"; KHÔNG thêm danh xưng như "Học sinh", "Bạn", "Em" hoặc "Con" trước placeholder
 - MỖI nhận xét PHẢI chứa đúng placeholder "${STUDENT_NAME_PLACEHOLDER}" ở vị trí tự nhiên trong câu
 - Giữ nguyên placeholder "${STUDENT_NAME_PLACEHOLDER}", KHÔNG được đổi thành tên thật hoặc placeholder khác
 - Ví dụ hợp lệ: "${STUDENT_NAME_PLACEHOLDER} đã ...", hoặc "Trong buổi học này, ${STUDENT_NAME_PLACEHOLDER} đã ..."
+- Ví dụ không hợp lệ: "Học sinh ${STUDENT_NAME_PLACEHOLDER} đã ...", "Bạn ${STUDENT_NAME_PLACEHOLDER} đã ..."
 
 ĐỊNH DẠNG:
 - Mỗi nhận xét nằm trên MỘT DÒNG
